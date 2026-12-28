@@ -149,12 +149,13 @@
         var ly = rect.bottom + 10;
 
         if (href.indexOf("#") !== -1) {
-          var targetPath = href.split("#")[0];
-          var currentPath = window.location.pathname;
-          if (!targetPath || targetPath === currentPath || targetPath === currentPath.replace(/\/$/, "")) {
-            launchSparkleBurst(lx, ly);
-            return;
-          }
+          try {
+            var parsed = new URL(link.href, window.location.href);
+            if (parsed.pathname.replace(/\/$/, "") === window.location.pathname.replace(/\/$/, "")) {
+              launchSparkleBurst(lx, ly);
+              return;
+            }
+          } catch (e) {}
         }
         try {
           sessionStorage.setItem("ql_nav_sparkle", "1");
@@ -180,8 +181,8 @@
     }
 
     var endpoint = alreadyCounted
-      ? "https://api.counterapi.dev/v1/qurious-labs-iiti/visits"
-      : "https://api.counterapi.dev/v1/qurious-labs-iiti/visits/up";
+      ? "https://abacus.jasoncameron.dev/get/qurious-labs-iiti/visits"
+      : "https://abacus.jasoncameron.dev/hit/qurious-labs-iiti/visits";
 
     fetch(endpoint, { method: "GET" })
       .then(function (res) {
@@ -189,12 +190,12 @@
         return res.json();
       })
       .then(function (data) {
-        if (data && typeof data.count === "number") {
+        if (data && typeof data.value === "number") {
           try {
             sessionStorage.setItem("ql_counted", "1");
-            sessionStorage.setItem("ql_visitor_count", String(data.count));
+            sessionStorage.setItem("ql_visitor_count", String(data.value));
           } catch (e) {}
-          el.textContent = "VISITOR #" + data.count.toLocaleString();
+          el.textContent = "VISITOR #" + data.value.toLocaleString();
         }
       })
       .catch(function () {
