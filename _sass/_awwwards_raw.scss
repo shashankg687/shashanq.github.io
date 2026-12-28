@@ -375,3 +375,129 @@ a {
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 24px;
 }
+
+.sidebar .author__desktop {
+  white-space: normal !important;
+  overflow: visible !important;
+  line-height: 1.45 !important;
+}
+
+/* Light / Bright Mode Overrides (when html[data-theme="dark"] is not active) */
+html:not([data-theme="dark"]) {
+  background-color: #F8FAFC !important;
+  color: #1E293B !important;
+
+  body {
+    background-color: #F8FAFC !important;
+    color: #1E293B !important;
+  }
+
+  h1, h2, h3, h4, h5, h6,
+  .raw-title-huge,
+  .author__name {
+    color: #0F172A !important;
+  }
+
+  a {
+    color: #3F6212 !important;
+    &:hover {
+      color: #0F172A !important;
+    }
+  }
+
+  .masthead {
+    background-color: rgba(255, 255, 255, 0.94) !important;
+    border-bottom: 1px solid #E2E8F0 !important;
+  }
+
+  #site-nav.greedy-nav .visible-links {
+    li a {
+      color: #475569 !important;
+      &:hover {
+        color: #3F6212 !important;
+      }
+    }
+    li.masthead__menu-item--lg a {
+      color: #0F172A !important;
+    }
+  }
+
+  .author__bio,
+  .sidebar .author__desktop,
+  .sidebar .author__urls a {
+    color: #475569 !important;
+  }
+
+  .raw-mono-label,
+  .brand-label {
+    color: #3F6212 !important;
+  }
+
+  .raw-card-luxury,
+  .brand-card,
+  .brand-grant-card {
+    background: #FFFFFF !important;
+    border: 1px solid #E2E8F0 !important;
+    color: #334155 !important;
+    &:hover {
+      background: #F1F5F9 !important;
+      border-color: #CBD5E1 !important;
+    }
+  }
+
+  .raw-card-highlight {
+    background: #F7FEE7 !important;
+    border: 1px solid #84CC16 !important;
+    color: #1E293B !important;
+  }
+
+  .raw-btn-lime {
+    background: #BFF549 !important;
+    color: #0F172A !important;
+    border: 1px solid #84CC16 !important;
+  }
+
+  .raw-btn-dark {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+    border: 1px solid #CBD5E1 !important;
+    &:hover {
+      background: #F1F5F9 !important;
+    }
+  }
+
+  .raw-ticker-container {
+    background: #F1F5F9 !important;
+    border-top: 1px solid #E2E8F0 !important;
+    border-bottom: 1px solid #E2E8F0 !important;
+  }
+
+  .raw-ticker-item {
+    color: #334155 !important;
+  }
+
+  .page__footer {
+    background-color: #F1F5F9 !important;
+    border-top: 1px solid #E2E8F0 !important;
+    color: #475569 !important;
+  }
+
+  .page__content {
+    [style*="color: #FFFFFF"] {
+      color: #0F172A !important;
+    }
+    [style*="color: #C5C8D4"],
+    [style*="color: #A0A0A0"],
+    [style*="color: #7A7F96"] {
+      color: #475569 !important;
+    }
+    [style*="color: #BFF549"] {
+      color: #3F6212 !important;
+    }
+    [style*="background: #0A0A0E"],
+    [style*="background: #060608"] {
+      background: #F1F5F9 !important;
+      border-color: #CBD5E1 !important;
+    }
+  }
+}

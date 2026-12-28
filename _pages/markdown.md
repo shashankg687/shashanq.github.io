@@ -493,7 +493,6 @@ Centre for Quantum Computing & Department of Physics
 Indian Institute of Technology Indore
 
 - **Email:** shashankg@iiti.ac.in
-- **Phone:** +91-6291805918
 - **Office Location:** IIT Indore Campus, Khandwa Road, Simrol, Indore 453552, India
 
 ### Alternative Contacts
