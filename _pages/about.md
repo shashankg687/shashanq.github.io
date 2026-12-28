@@ -17,21 +17,21 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
       <span class="raw-mono-label" style="color: #7A7F96;">EST. 2025</span>
     </div>
 
-    <h1 class="raw-title-huge">QUANTUM<br><span style="color: #BFF549;">CIPHER</span> LABS</h1>
+    <h1 class="raw-title-huge">QURIOUS<br><span style="color: #BFF549;">LABS</span></h1>
 
     <div style="max-width: 780px; margin-bottom: 32px;">
       <p style="font-size: 20px; color: #FFFFFF; font-weight: 700; line-height: 1.4; margin-bottom: 12px;">
         “God seems to play dice in the quantum world.”
       </p>
       <p style="font-size: 15px; color: #C5C8D4; line-height: 1.6;">
-        Research group led by <strong>Dr. Shashank Gupta</strong> (Assistant Professor, IIT Indore | Ex-Research Lead at QNu Labs | Ex-Postdoc at OIST, Japan). We pioneer multipartite quantum correlation theory, device-independent QKD networks, and post-quantum cryptographic security.
+        Research group led by <strong>Dr. Shashank Gupta</strong> (Assistant Professor, IIT Indore | Visiting Researcher, Univ. of Strathclyde | Ex-Research Lead at QNu Labs | Ex-Postdoc at OIST, Japan). We pioneer multipartite quantum correlation theory, device-independent QKD networks, and post-quantum cryptographic security.
       </p>
     </div>
 
     <div style="display: flex; gap: 16px; flex-wrap: wrap;">
       <a href="#grants" class="raw-btn-lime">Explore ₹9.3+ Cr Grants ↓</a>
-      <a href="#patents" class="raw-btn-dark">View Patent Vault (6)</a>
-      <a href="#publications" class="raw-btn-dark">Publications (15+)</a>
+      <a href="#patents" class="raw-btn-dark">View Patent Vault (8)</a>
+      <a href="#publications" class="raw-btn-dark">Publications (20+)</a>
     </div>
   </div>
 
@@ -39,17 +39,18 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
   <div class="raw-ticker-container">
     <div class="raw-ticker-track">
       <span class="raw-ticker-item">₹9.3+ CRORE SPONSORED GRANTS</span>
-      <span class="raw-ticker-item">4 GRANTED PATENTS + 2 FILED</span>
-      <span class="raw-ticker-item">15+ REPUTED JOURNAL PUBLICATIONS</span>
+      <span class="raw-ticker-item">6 GRANTED PATENTS (4 IN + 2 US) + 2 FILED</span>
+      <span class="raw-ticker-item">20+ REPUTED JOURNAL PUBLICATIONS &amp; PREPRINTS</span>
+      <span class="raw-ticker-item">GIFT FUTURELAB 2026 WINNER (2ND POSITION)</span>
       <span class="raw-ticker-item">150 KM POINT-TO-POINT QKD</span>
       <span class="raw-ticker-item">CHAQRA POINT-TO-MULTIPOINT NETWORK</span>
       <span class="raw-ticker-item">ANRF PRIME MINISTER ECR GRANT SCHEME</span>
-      <span class="raw-ticker-item">IIT INDORE & QNU LABS COLLABORATION</span>
+      <span class="raw-ticker-item">UNIV. OF STRATHCLYDE VISITING RESEARCHER</span>
       <!-- Duplicate for smooth loop -->
       <span class="raw-ticker-item">₹9.3+ CRORE SPONSORED GRANTS</span>
-      <span class="raw-ticker-item">4 GRANTED PATENTS + 2 FILED</span>
-      <span class="raw-ticker-item">15+ REPUTED JOURNAL PUBLICATIONS</span>
-      <span class="raw-ticker-item">150 KM POINT-TO-POINT QKD</span>
+      <span class="raw-ticker-item">6 GRANTED PATENTS (4 IN + 2 US) + 2 FILED</span>
+      <span class="raw-ticker-item">20+ REPUTED JOURNAL PUBLICATIONS &amp; PREPRINTS</span>
+      <span class="raw-ticker-item">GIFT FUTURELAB 2026 WINNER (2ND POSITION)</span>
     </div>
   </div>
 
@@ -58,19 +59,54 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
     <div class="raw-card-luxury">
       <span class="raw-mono-label">SPONSORED FUNDING</span>
       <div style="font-family: 'Syne', sans-serif; font-size: 42px; font-weight: 800; color: #BFF549; margin: 8px 0;">₹9.3+ CR</div>
-      <p style="font-size: 13px; color: #7A7F96; margin: 0;">Total grants across ANRF PM ECR, MoD iDEX, NCSC & IIT Indore.</p>
+      <p style="font-size: 13px; color: #7A7F96; margin: 0;">Total grants across ANRF PM ECR, MoD iDEX, NCSC &amp; IIT Indore.</p>
     </div>
 
     <div class="raw-card-luxury">
       <span class="raw-mono-label">INTELLECTUAL PROPERTY</span>
-      <div style="font-family: 'Syne', sans-serif; font-size: 28px; font-weight: 800; color: #FFFFFF; margin: 8px 0; word-break: break-word;">4 GRANTED</div>
-      <p style="font-size: 13px; color: #7A7F96; margin: 0;">Commercial QKD & RNG patents granted + 2 additional under examination.</p>
+      <div style="font-family: 'Syne', sans-serif; font-size: 28px; font-weight: 800; color: #FFFFFF; margin: 8px 0; word-break: break-word;">6 GRANTED</div>
+      <p style="font-size: 13px; color: #7A7F96; margin: 0;">4 Indian &amp; 2 US QKD/RNG patents granted + 2 additional under examination.</p>
     </div>
 
     <div class="raw-card-luxury">
       <span class="raw-mono-label">PEER-REVIEWED OUTPUT</span>
-      <div style="font-family: 'Syne', sans-serif; font-size: 42px; font-weight: 800; color: #BFF549; margin: 8px 0;">15+ PAPERS</div>
-      <p style="font-size: 13px; color: #7A7F96; margin: 0;">Published in PRL, Physical Review Research, PRA, Sci Rep & QIP.</p>
+      <div style="font-family: 'Syne', sans-serif; font-size: 42px; font-weight: 800; color: #BFF549; margin: 8px 0;">20+ PAPERS</div>
+      <p style="font-size: 13px; color: #7A7F96; margin: 0;">Published in PRL, IEEE TQE, PRR, PRA, Sci Rep, Digital Threats &amp; QIP.</p>
+    </div>
+  </div>
+
+  <!-- Group Highlights & Recent Moments -->
+  <div id="highlights" style="margin-bottom: 72px; scroll-margin-top: 100px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
+      <div>
+        <span class="raw-mono-label">// GROUP HIGHLIGHTS</span>
+        <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Team &amp; Recent Milestones</h2>
+      </div>
+      <a href="{{ base_path }}/members/" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #BFF549;">Meet All Members →</a>
+    </div>
+
+    <div class="raw-card-highlight" style="margin-bottom: 20px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+        <span class="raw-mono-label" style="color: #BFF549;">QURIOUS LABS • GROUP COLLAGE</span>
+        <a href="{{ base_path }}/members/" style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #BFF549;">View Full Team Profiles →</a>
+      </div>
+      <img src="{{ base_path }}/images/qurious-labs-group-collage.jpg" alt="Qurious Labs Group Members Collage" style="width: 100%; border-radius: 4px; display: block;">
+    </div>
+
+    <div class="raw-grid-2">
+      <div class="raw-card-luxury">
+        <span class="raw-mono-label" style="color: #BFF549;">DEC 2026 • GIFT FUTURELAB GRAND CHALLENGE</span>
+        <img src="{{ base_path }}/images/gift-futurelab-2026.jpg" alt="GIFT FutureLab Grand Challenge 2026-2027 Second Position Winner" style="width: 100%; height: 240px; object-fit: cover; border-radius: 4px; margin: 12px 0;">
+        <h3 style="font-size: 18px; color: #FFFFFF; margin-bottom: 6px;">Winner, 2nd Position (₹ 2,00,000)</h3>
+        <p style="font-size: 13px; color: #C5C8D4; margin: 0;">GIFT FutureLab Grand Challenge 2026–2027, GIFT City / IIEC IIT Gandhinagar (Dec 22, 2026).</p>
+      </div>
+
+      <div class="raw-card-luxury">
+        <span class="raw-mono-label" style="color: #BFF549;">NOV – DEC 2026 • UNIVERSITY OF STRATHCLYDE</span>
+        <img src="{{ base_path }}/images/strathclyde-visit-2026.jpg" alt="University of Strathclyde research collaboration" style="width: 100%; height: 240px; object-fit: cover; border-radius: 4px; margin: 12px 0;">
+        <h3 style="font-size: 18px; color: #FFFFFF; margin-bottom: 6px;">Visiting Researcher, Glasgow, UK</h3>
+        <p style="font-size: 13px; color: #C5C8D4; margin: 0;">International research collaboration on multipartite quantum correlations and quantum networks.</p>
+      </div>
     </div>
   </div>
 
@@ -144,12 +180,32 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
     <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
       <div>
         <span class="raw-mono-label">// INTELLECTUAL PROPERTY VAULT</span>
-        <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Patents (4 Granted + 2 Filed)</h2>
+        <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Patents (6 Granted + 2 Filed)</h2>
       </div>
-      <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #BFF549;">COMMERCIAL & RESEARCH IP</span>
+      <a href="{{ base_path }}/publications/" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #BFF549;">Full IP Vault →</a>
     </div>
 
     <div class="raw-grid-2">
+
+      <div class="raw-card-highlight">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+          <span class="raw-mono-label" style="color: #BFF549;">US PATENT GRANTED • US12726341B2</span>
+          <span style="font-family: 'JetBrains Mono'; font-size: 11px; color: #BFF549;">01/09/2026</span>
+        </div>
+        <h3 style="font-size: 17px; color: #FFFFFF; margin-bottom: 8px;">METHOD AND SYSTEM FOR GENERATING DECOY AND SIGNAL PULSES FOR QUANTUM KEY DISTRIBUTION PROTOCOL</h3>
+        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">Inventors: Dilip Kumar Singh, Krishnan Rajesh Kumar, Shashank Gupta</p>
+        <p style="font-size: 12px; color: #BFF549;">Assignee: QuNu Labs Pvt. Ltd.</p>
+      </div>
+
+      <div class="raw-card-highlight">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+          <span class="raw-mono-label" style="color: #BFF549;">US PATENT GRANTED • US12712718B2</span>
+          <span style="font-family: 'JetBrains Mono'; font-size: 11px; color: #BFF549;">18/08/2026</span>
+        </div>
+        <h3 style="font-size: 17px; color: #FFFFFF; margin-bottom: 8px;">SYSTEM AND METHOD FOR POINT-TO-POINT DECOY DIFFERENTIAL PHASE SHIFT (DPS) QUANTUM KEY DISTRIBUTION (QKD)</h3>
+        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">Inventors: Krishnan Rajesh Kumar, Dilip Kumar Singh, Shashank Gupta, Vijayalaxmi Mogiligidda, Sunil Kumar Gupta</p>
+        <p style="font-size: 12px; color: #BFF549;">Assignee: QuNu Labs Pvt. Ltd.</p>
+      </div>
 
       <div class="raw-card-luxury">
         <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
@@ -219,12 +275,42 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
     <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
       <div>
         <span class="raw-mono-label">// RESEARCH OUTPUT</span>
-        <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Featured Publications (15+)</h2>
+        <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Featured Publications (20+)</h2>
       </div>
-      <a href="https://scholar.google.com/citations?user=4dn4lHGbFzAC&hl=en" target="_blank" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #BFF549;">Google Scholar Profile →</a>
+      <div style="display: flex; gap: 16px; align-items: center;">
+        <a href="{{ base_path }}/publications/" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #BFF549;">All 22 Publications →</a>
+        <a href="https://scholar.google.com/citations?user=4dn4lHGbFzAC&hl=en" target="_blank" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7A7F96;">Google Scholar ↗</a>
+      </div>
     </div>
 
     <div style="display: grid; gap: 16px;">
+
+      <div class="raw-card-luxury">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
+          <span class="raw-mono-label">IEEE TRANSACTIONS ON QUANTUM ENGINEERING (2026)</span>
+          <span style="font-family: 'JetBrains Mono'; font-size: 12px; color: #BFF549;">2026</span>
+        </div>
+        <h3 style="font-size: 18px; color: #FFFFFF; margin-bottom: 8px;">Record Long Distance Quantum-Classical Co-Transmission Enabled by Reduced Crosstalk Multi-Core Fiber</h3>
+        <p style="font-size: 13px; color: #C5C8D4; margin: 0;">Abhishek Mani Shukla, Pramod Mishra, Vijayalakshmi Mogligidda, Shashank Gupta, Rajesh Kumar Krishnan, et al. — <i>IEEE Transactions on Quantum Engineering (2026)</i></p>
+      </div>
+
+      <div class="raw-card-luxury">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
+          <span class="raw-mono-label">INTECHOPEN BOOK CHAPTER (2026)</span>
+          <span style="font-family: 'JetBrains Mono'; font-size: 12px; color: #BFF549;">2026</span>
+        </div>
+        <h3 style="font-size: 18px; color: #FFFFFF; margin-bottom: 8px;">Commercial Quantum Cryptography</h3>
+        <p style="font-size: 13px; color: #C5C8D4; margin: 0;">Shashank Gupta — <i>IntechOpen, DOI: 10.5772/intechopen.1018501 (2026)</i></p>
+      </div>
+
+      <div class="raw-card-luxury">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
+          <span class="raw-mono-label">QUANTUM INFORMATION PROCESSING (2026)</span>
+          <span style="font-family: 'JetBrains Mono'; font-size: 12px; color: #BFF549;">2026</span>
+        </div>
+        <h3 style="font-size: 18px; color: #FFFFFF; margin-bottom: 8px;">Security of device-independent quantum key distribution under sequential attack</h3>
+        <p style="font-size: 13px; color: #C5C8D4; margin: 0;">Pritam Roy, Souradeep Sasmal, Subhankar Bera, Shashank Gupta, Arup Roy, A. S. Majumdar — <i>Quantum Inf Process 25, 225 (2026)</i> (arXiv:2411.16822)</p>
+      </div>
 
       <div class="raw-card-luxury">
         <div style="display: flex; justify-content: space-between; margin-bottom: 6px;">
@@ -288,12 +374,33 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
     <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
       <div>
         <span class="raw-mono-label">// TALENT & MENTORSHIP</span>
-        <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Students & Fellows Mentored (15+)</h2>
+        <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Students &amp; Fellows Mentored (16+)</h2>
       </div>
-      <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #BFF549;">IIT INDORE • SPARQ • QINTERN</span>
+      <a href="{{ base_path }}/members/" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #BFF549;">View All Members &amp; Photos →</a>
     </div>
 
     <div class="raw-grid-3">
+
+      <div class="raw-card-luxury">
+        <span class="raw-mono-label">UNDERGRAD • IIT INDORE</span>
+        <h4 style="font-size: 16px; color: #FFFFFF; margin-bottom: 4px;">M N Yugendran</h4>
+        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">Fall 2026 • B.Tech Engineering Physics Project</p>
+        <p style="font-size: 12px; color: #BFF549;">Project: FPGA post-processing algorithms for QRNGs</p>
+      </div>
+
+      <div class="raw-card-luxury">
+        <span class="raw-mono-label">PRIUS FELLOW • IIT INDORE</span>
+        <h4 style="font-size: 16px; color: #FFFFFF; margin-bottom: 4px;">V Hemal</h4>
+        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">Fall 2026 • PRIUS Project</p>
+        <p style="font-size: 12px; color: #BFF549;">Project: PQC-based quantum network for healthcare</p>
+      </div>
+
+      <div class="raw-card-luxury">
+        <span class="raw-mono-label">PRIUS FELLOW • IIT INDORE</span>
+        <h4 style="font-size: 16px; color: #FFFFFF; margin-bottom: 4px;">Abhiroop Gohar &amp; Aarush Pravin Bindod</h4>
+        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">Fall 2026 • PRIUS Project</p>
+        <p style="font-size: 12px; color: #BFF549;">Project: Benchmarking quantum algorithms for finance</p>
+      </div>
 
       <div class="raw-card-luxury">
         <span class="raw-mono-label">UNDERGRAD • IIT INDORE</span>
@@ -303,40 +410,63 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
       </div>
 
       <div class="raw-card-luxury">
-        <span class="raw-mono-label">PROJECT FELLOW • IIT (BHU) VARANASI</span>
-        <h4 style="font-size: 16px; color: #FFFFFF; margin-bottom: 4px;">Gaurav Rudra Malik</h4>
-        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">SPARQ Internship 2025</p>
-        <p style="font-size: 12px; color: #BFF549;">Project: Modulator Free Transmitter for DPS-QKD</p>
+        <span class="raw-mono-label">UNDERGRAD • IIT INDORE</span>
+        <h4 style="font-size: 16px; color: #FFFFFF; margin-bottom: 4px;">Sajal Jain &amp; Prince Kumar</h4>
+        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">Spring 2026 • B.Tech Seminar</p>
+        <p style="font-size: 12px; color: #BFF549;">Projects: QKD Networks &amp; Device-Independent QCom</p>
       </div>
 
       <div class="raw-card-luxury">
-        <span class="raw-mono-label">PROJECT FELLOW • IIT MADRAS</span>
-        <h4 style="font-size: 16px; color: #FFFFFF; margin-bottom: 4px;">Zainab Chaudhary</h4>
-        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">SPARQ Internship 2025</p>
-        <p style="font-size: 12px; color: #BFF549;">Project: Optical Injection Locking QKD</p>
+        <span class="raw-mono-label">GRADUATE • IIT INDORE</span>
+        <h4 style="font-size: 16px; color: #FFFFFF; margin-bottom: 4px;">Gulshan Kumar</h4>
+        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">Spring 2026 • M.Sc. Physics Seminar</p>
+        <p style="font-size: 12px; color: #BFF549;">Project: Entanglement-Based QKD Networks</p>
       </div>
 
+    </div>
+  </div>
+
+  <!-- Honors & Awards -->
+  <div id="awards" style="margin-bottom: 72px; scroll-margin-top: 100px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
+      <div>
+        <span class="raw-mono-label">// RECOGNITION</span>
+        <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Honors &amp; Awards</h2>
+      </div>
+      <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #BFF549;">2014 – 2026</span>
+    </div>
+
+    <div class="raw-grid-3">
+      <div class="raw-card-highlight">
+        <span class="raw-mono-label" style="color: #BFF549;">2026 • GIFT CITY, GANDHINAGAR</span>
+        <h4 style="font-size: 16px; color: #FFFFFF; margin: 6px 0;">Winner, 2nd Position — GIFT FutureLab Grand Challenge 2026</h4>
+        <p style="font-size: 12px; color: #C5C8D4; margin: 0;">Awarded ₹ 2,00,000 cash prize.</p>
+      </div>
       <div class="raw-card-luxury">
-        <span class="raw-mono-label">UNDERGRAD • IISER KOLKATA</span>
-        <h4 style="font-size: 16px; color: #FFFFFF; margin-bottom: 4px;">Akash Chandra Behera</h4>
-        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">QIntern 2022</p>
-        <p style="font-size: 12px; color: #BFF549;">Project: Continuous Variable QRNGs</p>
+        <span class="raw-mono-label">2025 • BENGALURU</span>
+        <h4 style="font-size: 16px; color: #FFFFFF; margin: 6px 0;">NQM Award, QuNu Labs Pvt. Ltd.</h4>
+        <p style="font-size: 12px; color: #7A7F96; margin: 0;">National Quantum Mission recognition.</p>
       </div>
-
       <div class="raw-card-luxury">
-        <span class="raw-mono-label">UNDERGRAD • IIT DELHI</span>
-        <h4 style="font-size: 16px; color: #FFFFFF; margin-bottom: 4px;">Avval Amil</h4>
-        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">QNu Labs Internship 2022</p>
-        <p style="font-size: 12px; color: #BFF549;">Project: Quantum Entropy Expansion</p>
+        <span class="raw-mono-label">2022 &amp; 2023 • BENGALURU</span>
+        <h4 style="font-size: 16px; color: #FFFFFF; margin: 6px 0;">Innovation Award (×2), QuNu Labs</h4>
+        <p style="font-size: 12px; color: #7A7F96; margin: 0;">Quantum security &amp; QKD innovation.</p>
       </div>
-
       <div class="raw-card-luxury">
-        <span class="raw-mono-label">UNDERGRAD • IIT KHARAGPUR</span>
-        <h4 style="font-size: 16px; color: #FFFFFF; margin-bottom: 4px;">Shreya Bhatt</h4>
-        <p style="font-size: 12px; color: #7A7F96; margin-bottom: 4px;">SPARQ Internship 2023</p>
-        <p style="font-size: 12px; color: #BFF549;">Project: Cascade Protocol Reconciliation</p>
+        <span class="raw-mono-label">2019 &amp; 2021 • SNBNCBS KOLKATA</span>
+        <h4 style="font-size: 16px; color: #FFFFFF; margin: 6px 0;">Best Presentation &amp; Poster, Bose-fest</h4>
+        <p style="font-size: 12px; color: #7A7F96; margin: 0;">Best online presentation (2021) &amp; poster (2019).</p>
       </div>
-
+      <div class="raw-card-luxury">
+        <span class="raw-mono-label">2017 • SNBNCBS &amp; CSIR</span>
+        <h4 style="font-size: 16px; color: #FFFFFF; margin: 6px 0;">M.Sc. Gold Medal &amp; CSIR-JRF (AIR 149)</h4>
+        <p style="font-size: 12px; color: #7A7F96; margin: 0;">1st position in M.Sc. Program with Gold Medal.</p>
+      </div>
+      <div class="raw-card-luxury">
+        <span class="raw-mono-label">2014 • IAPT INDIA</span>
+        <h4 style="font-size: 16px; color: #FFFFFF; margin: 6px 0;">3rd Position, National Experimental Skill Test (NEST)</h4>
+        <p style="font-size: 12px; color: #7A7F96; margin: 0;">Medal and cash prize.</p>
+      </div>
     </div>
   </div>
 

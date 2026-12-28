@@ -50,16 +50,52 @@ author_profile: true
     </div>
   </div>
 
-  <!-- All Journal Publications -->
-  <div>
+  <!-- Preprints -->
+  <div style="margin-bottom: 40px;">
+    <span class="brand-label">ARXIV PREPRINTS</span>
+    <h2 style="font-size: 24px; color: #FFFFFF; margin-bottom: 16px; border-bottom: 1px solid #252525; padding-bottom: 8px;">Preprints</h2>
+    <div style="display: grid; gap: 16px;">
+      {% for post in site.publications reversed %}
+        {% if post.category == 'preprints' %}
+          <div class="brand-card" style="margin-bottom: 0;">
+            <h3 style="font-size: 16px; color: #FFFFFF; margin-bottom: 8px;"><a href="{{ post.url }}">{{ post.title }}</a></h3>
+            <p style="font-size: 13px; color: #A0A0A0; margin: 0;">{{ post.citation }}</p>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+
+  <!-- Journal Articles -->
+  <div style="margin-bottom: 40px;">
     <span class="brand-label">PEER-REVIEWED PAPERS</span>
-    <h2 style="font-size: 24px; color: #FFFFFF; margin-bottom: 16px; border-bottom: 1px solid #252525; padding-bottom: 8px;">Articles & Preprints</h2>
-    
-    {% for post in site.publications reversed %}
-      {% if post.category != 'patents-granted' and post.category != 'patents-filed' %}
-        {% include archive-single.html %}
-      {% endif %}
-    {% endfor %}
+    <h2 style="font-size: 24px; color: #FFFFFF; margin-bottom: 16px; border-bottom: 1px solid #252525; padding-bottom: 8px;">Journal Articles</h2>
+    <div style="display: grid; gap: 16px;">
+      {% for post in site.publications reversed %}
+        {% if post.category == 'manuscripts' %}
+          <div class="brand-card" style="margin-bottom: 0;">
+            <h3 style="font-size: 16px; color: #FFFFFF; margin-bottom: 8px;"><a href="{{ post.url }}">{{ post.title }}</a></h3>
+            <p style="font-size: 13px; color: #A0A0A0; margin: 0;">{{ post.citation }}</p>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+
+  <!-- Book Chapters & Conference Papers -->
+  <div style="margin-bottom: 40px;">
+    <span class="brand-label">BOOKS & PROCEEDINGS</span>
+    <h2 style="font-size: 24px; color: #FFFFFF; margin-bottom: 16px; border-bottom: 1px solid #252525; padding-bottom: 8px;">Book Chapters &amp; Conference Papers</h2>
+    <div style="display: grid; gap: 16px;">
+      {% for post in site.publications reversed %}
+        {% if post.category == 'books' or post.category == 'conferences' %}
+          <div class="brand-card" style="margin-bottom: 0;">
+            <h3 style="font-size: 16px; color: #FFFFFF; margin-bottom: 8px;"><a href="{{ post.url }}">{{ post.title }}</a></h3>
+            <p style="font-size: 13px; color: #A0A0A0; margin: 0;">{{ post.citation }}</p>
+          </div>
+        {% endif %}
+      {% endfor %}
+    </div>
   </div>
 
 </div>
