@@ -13,7 +13,7 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
   <!-- Hero Section -->
   <div style="margin-bottom: 32px;">
     <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; margin-bottom: 16px;">
-      <span class="raw-mono-label">// IIT INDORE • CENTRE FOR QUANTUM COMPUTING</span>
+      <span class="raw-mono-label">// IIT INDORE • INTERDISCIPLINARY CENTRE FOR QUANTUM COMPUTING</span>
       <span class="raw-mono-label" style="color: #7A7F96;">EST. 2025</span>
     </div>
 
@@ -519,7 +519,7 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
     <img src="{{ base_path }}/images/sha_iiti.png" alt="Dr. Shashank Gupta" style="height: 120px; width: 120px; object-fit: cover; border-radius: 4px; border: 2px solid #BFF549; margin-bottom: 16px;">
     <p style="font-size: 15px; color: #FFFFFF; font-weight: 700; margin: 0 0 4px 0;">Dr. Shashank Gupta</p>
     <p style="font-size: 13px; color: #7A7F96; margin: 0;">
-      Centre for Quantum Computing | Department of Physics<br>
+      Interdisciplinary Centre for Quantum Computing | Department of Physics<br>
       <strong style="color: #FFFFFF;">Indian Institute of Technology Indore</strong>
     </p>
   </div>

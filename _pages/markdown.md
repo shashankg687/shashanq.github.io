@@ -489,7 +489,7 @@ redirect_from:
 
 **Dr. Shashank Gupta**  
 **Assistant Professor, Qurious Labs**  
-Centre for Quantum Computing & Department of Physics  
+Interdisciplinary Centre for Quantum Computing & Department of Physics  
 Indian Institute of Technology Indore
 
 - **Email:** shashankg@iiti.ac.in

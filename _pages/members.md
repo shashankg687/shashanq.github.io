@@ -66,7 +66,7 @@ author_profile: true
           Doctoral Researcher, IIT Indore
         </p>
         <p style="color: #C5C8D4; font-size: 14px; line-height: 1.6; margin: 0;">
-          Research focuses on quantum communication protocols and cryptographic security under the supervision of Dr. Shashank Gupta at the Centre for Quantum Computing.
+          Research focuses on quantum communication protocols and cryptographic security under the supervision of Dr. Shashank Gupta at the Interdisciplinary Centre for Quantum Computing.
         </p>
       </div>
     </div>

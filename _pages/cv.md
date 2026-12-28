@@ -113,7 +113,7 @@ redirect_from:
         <span class="brand-badge">NOV 2025</span>
         <h3 style="font-size: 20px; color: #FFFFFF; margin-bottom: 8px;">Qurious Labs Formed at IIT Indore</h3>
         <p style="font-size: 14px; color: #A0A0A0; margin: 0; line-height: 1.6;">
-          Dr. Shashank Gupta joined IIT Indore as Assistant Professor at the Centre for Quantum Computing and Department of Physics, officially forming <strong>Qurious Labs</strong> to lead research in quantum information, QKD networks, and post-quantum security.
+          Dr. Shashank Gupta joined IIT Indore as Assistant Professor at the Interdisciplinary Centre for Quantum Computing and Department of Physics, officially forming <strong>Qurious Labs</strong> to lead research in quantum information, QKD networks, and post-quantum security.
         </p>
       </div>
 
