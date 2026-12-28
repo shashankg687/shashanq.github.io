@@ -9,3 +9,5 @@ location: "Online"
 ---
 
 Organized the virtual workshop *What Quantum Industry Wants?*, bridging academic quantum research and industry requirements.
+
+- **Workshop Portal:** [https://shashankg687.github.io/what-qi-wants/](https://shashankg687.github.io/what-qi-wants/)

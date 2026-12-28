@@ -108,6 +108,22 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
         <p style="font-size: 13px; color: #C5C8D4; margin: 0;">International research collaboration on multipartite quantum correlations and quantum networks.</p>
       </div>
     </div>
+
+    <div class="raw-grid-2" style="margin-top: 24px;">
+      <div class="raw-card-highlight">
+        <span class="raw-mono-label" style="color: #BFF549;">LAB INFRASTRUCTURE • OPTICAL HARDWARE</span>
+        <h3 style="font-size: 20px; color: #FFFFFF; margin-bottom: 8px;">Optical Hardware Facility — Quantum Ising Optimizer</h3>
+        <p style="font-size: 13px; color: #C5C8D4; margin-bottom: 16px;">Explore our optical hardware testbed and Quantum Ising Optimizer platform developed at Qurious Labs.</p>
+        <a href="https://quantum-ising-optimizer.shashankg554.workers.dev/" target="_blank" class="raw-btn-lime" style="font-size: 12px; padding: 8px 16px;">Launch Optical Hardware Facility ↗</a>
+      </div>
+
+      <div class="raw-card-highlight">
+        <span class="raw-mono-label" style="color: #BFF549;">COMMUNITY &amp; OUTREACH • INDUSTRY DIALOGUE</span>
+        <h3 style="font-size: 20px; color: #FFFFFF; margin-bottom: 8px;">What Quantum Industry Wants?</h3>
+        <p style="font-size: 13px; color: #C5C8D4; margin-bottom: 16px;">Bridging academic quantum research with real-world industry requirements and workforce readiness.</p>
+        <a href="https://shashankg687.github.io/what-qi-wants/" target="_blank" class="raw-btn-dark" style="font-size: 12px; padding: 8px 16px;">Visit What Quantum Industry Wants ↗</a>
+      </div>
+    </div>
   </div>
 
   <!-- Grants & Sponsored Projects Matrix -->

@@ -72,6 +72,27 @@ author_profile: true
     </div>
   </div>
 
+  <!-- Project Staff -->
+  <div style="margin-bottom: 48px;">
+    <span class="brand-label">RESEARCH STAFF</span>
+    <h2 style="font-size: 22px; color: #FFFFFF; margin-bottom: 24px; border-bottom: 1px solid #252525; padding-bottom: 8px;">Project Associates</h2>
+
+    <div class="brand-grant-card" style="display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap;">
+      <img src="{{ base_path }}/images/members/Souvik_Sarkar.jpg" alt="Souvik Sarkar"
+        style="width: 120px; height: 120px; object-fit: cover; object-position: top; border-radius: 4px; border: 2px solid #BFF549; flex-shrink: 0;">
+      <div style="flex: 1; min-width: 220px;">
+        <span class="brand-badge">PROJECT ASSOCIATE</span>
+        <h3 style="font-size: 22px; color: #FFFFFF; margin: 12px 0 6px 0;">Souvik Sarkar</h3>
+        <p style="color: #BFF549; font-weight: 700; font-size: 13px; margin-bottom: 12px;">
+          ANRF Prime Minister Early Career Research Grant (PM ECRG) Project
+        </p>
+        <p style="color: #C5C8D4; font-size: 14px; line-height: 1.6; margin: 0;">
+          Project Associate working on the ANRF PM ECRG-funded research project at Qurious Labs, IIT Indore.
+        </p>
+      </div>
+    </div>
+  </div>
+
   <!-- IIT Indore Undergraduate & Graduate Researchers -->
   <div style="margin-bottom: 48px;">
     <span class="brand-label">IIT INDORE GROUP</span>
@@ -217,11 +238,6 @@ author_profile: true
       </div>
 
       <div class="brand-card" style="margin-bottom: 0; display: flex; gap: 12px; align-items: center;">
-        <img src="{{ base_path }}/images/members/Souvik_Sarkar.jpg" alt="Souvik Sarkar" style="width: 56px; height: 56px; object-fit: cover; object-position: top; border-radius: 4px;">
-        <div><h4 style="font-size: 15px; color: #FFFFFF; margin: 0;">Souvik Sarkar</h4><p style="font-size: 12px; color: #7A7F96; margin: 2px 0 0 0;">Qurious Labs Member</p></div>
-      </div>
-
-      <div class="brand-card" style="margin-bottom: 0; display: flex; gap: 12px; align-items: center;">
         <img src="{{ base_path }}/images/members/Shreya_bhatt.png" alt="Shreya Bhatt" style="width: 56px; height: 56px; object-fit: cover; object-position: top; border-radius: 4px;">
         <div><h4 style="font-size: 15px; color: #FFFFFF; margin: 0;">Shreya Bhatt</h4><p style="font-size: 12px; color: #7A7F96; margin: 2px 0 0 0;">SPARQ 2023 • IIT Kharagpur</p></div>
       </div>
@@ -265,10 +281,10 @@ author_profile: true
   </div>
 
   <!-- Join Us CTA -->
-  <div style="text-align: center; padding: 48px 24px; border: 1px solid #1E1E28; background: #0A0A0E; border-radius: 4px;">
+  <div class="raw-card-luxury" style="text-align: center; padding: 48px 24px; border-radius: 4px;">
     <span class="brand-label" style="display: block; margin-bottom: 12px;">JOIN QURIOUS LABS</span>
-    <h2 style="font-size: 28px; color: #FFFFFF; margin-bottom: 12px;">We Are Recruiting</h2>
-    <p style="color: #A0A0A0; font-size: 15px; max-width: 520px; margin: 0 auto 24px auto; line-height: 1.6;">
+    <h2 style="font-size: 28px; margin-bottom: 12px;">We Are Recruiting</h2>
+    <p style="font-size: 15px; max-width: 520px; margin: 0 auto 24px auto; line-height: 1.6;">
       Motivated PhD students and research interns passionate about quantum cryptography, device-independent protocols, and post-quantum security are encouraged to reach out.
     </p>
     <a href="mailto:shashankg@iiti.ac.in" class="raw-btn-lime">Get in Touch ↗</a>
