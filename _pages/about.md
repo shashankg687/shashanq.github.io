@@ -77,7 +77,7 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
 
   <!-- Group Highlights & Recent Moments -->
   <div id="highlights" style="margin-bottom: 72px; scroll-margin-top: 100px;">
-    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
       <div>
         <span class="raw-mono-label">// GROUP HIGHLIGHTS</span>
         <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Team &amp; Recent Milestones</h2>
@@ -128,7 +128,7 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
 
   <!-- Grants & Sponsored Projects Matrix -->
   <div id="grants" style="margin-bottom: 72px; scroll-margin-top: 100px;">
-    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
       <div>
         <span class="raw-mono-label">// FUNDING PORTFOLIO</span>
         <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Sponsored Research Projects (₹9.33+ Crores)</h2>
@@ -193,7 +193,7 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
 
   <!-- Patents Vault Section -->
   <div id="patents" style="margin-bottom: 72px; scroll-margin-top: 100px;">
-    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
       <div>
         <span class="raw-mono-label">// INTELLECTUAL PROPERTY VAULT</span>
         <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Patents (6 Granted + 2 Filed)</h2>
@@ -288,12 +288,12 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
 
   <!-- Peer-Reviewed Publications Matrix -->
   <div id="publications" style="margin-bottom: 72px; scroll-margin-top: 100px;">
-    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
       <div>
         <span class="raw-mono-label">// RESEARCH OUTPUT</span>
         <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Featured Publications (20+)</h2>
       </div>
-      <div style="display: flex; gap: 16px; align-items: center;">
+      <div style="display: flex; gap: 16px; align-items: center; flex-wrap: wrap;">
         <a href="{{ base_path }}/publications/" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #BFF549;">All 22 Publications →</a>
         <a href="https://scholar.google.com/citations?user=4dn4lHGbFzAC&hl=en" target="_blank" style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7A7F96;">Google Scholar ↗</a>
       </div>
@@ -387,7 +387,7 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
 
   <!-- Mentorship Network -->
   <div id="mentorship" style="margin-bottom: 72px; scroll-margin-top: 100px;">
-    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
       <div>
         <span class="raw-mono-label">// TALENT & MENTORSHIP</span>
         <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Students &amp; Fellows Mentored (16+)</h2>
@@ -444,7 +444,7 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
 
   <!-- Honors & Awards -->
   <div id="awards" style="margin-bottom: 72px; scroll-margin-top: 100px;">
-    <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
       <div>
         <span class="raw-mono-label">// RECOGNITION</span>
         <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Honors &amp; Awards</h2>
