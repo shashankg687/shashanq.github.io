@@ -287,7 +287,10 @@ author_profile: true
     <p style="font-size: 15px; max-width: 520px; margin: 0 auto 24px auto; line-height: 1.6;">
       Motivated PhD students and research interns passionate about quantum cryptography, device-independent protocols, and post-quantum security are encouraged to reach out.
     </p>
-    <a href="mailto:shashankg@iiti.ac.in" class="raw-btn-lime">Get in Touch ↗</a>
+    <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+      <a href="{{ base_path }}/markdown/" class="raw-btn-lime">View Openings &amp; Apply →</a>
+      <a href="mailto:shashankg@iiti.ac.in" class="raw-btn-dark">Get in Touch ↗</a>
+    </div>
   </div>
 
 </div>

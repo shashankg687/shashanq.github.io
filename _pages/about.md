@@ -30,8 +30,9 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
 
     <div style="display: flex; gap: 16px; flex-wrap: wrap;">
       <a href="#grants" class="raw-btn-lime">Explore ₹9.3+ Cr Grants ↓</a>
-      <a href="#patents" class="raw-btn-dark">View Patent Vault (8)</a>
-      <a href="#publications" class="raw-btn-dark">Publications (20+)</a>
+      <a href="#patents" class="raw-btn-dark">Patent Vault (8)</a>
+      <a href="{{ base_path }}/publications/" class="raw-btn-dark">Publications (20+)</a>
+      <a href="{{ base_path }}/cv/" class="raw-btn-dark">Group News &amp; Profile →</a>
     </div>
   </div>
 
@@ -72,6 +73,43 @@ excerpt: "Dr. Shashank Gupta | Quantum Information, Cryptography & Post-Quantum 
       <span class="raw-mono-label">PEER-REVIEWED OUTPUT</span>
       <div style="font-family: 'Syne', sans-serif; font-size: 42px; font-weight: 800; color: #BFF549; margin: 8px 0;">20+ PAPERS</div>
       <p style="font-size: 13px; color: #7A7F96; margin: 0;">Published in PRL, IEEE TQE, PRR, PRA, Sci Rep, Digital Threats &amp; QIP.</p>
+    </div>
+  </div>
+
+  <!-- Research Themes -->
+  <div id="research-themes" style="margin-bottom: 72px; scroll-margin-top: 100px;">
+    <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 24px; border-bottom: 1px solid #1E1E28; padding-bottom: 16px;">
+      <div>
+        <span class="raw-mono-label">// CORE PILLARS</span>
+        <h2 style="font-size: 36px; font-weight: 800; margin: 0;">Research Themes</h2>
+      </div>
+      <span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #BFF549;">THEORY • SIMULATION • HARDWARE</span>
+    </div>
+
+    <div class="raw-grid-2">
+      <div class="raw-card-luxury">
+        <span class="raw-mono-label">01 • QUANTUM NETWORKS &amp; QKD</span>
+        <h3 style="font-size: 20px; color: #FFFFFF; margin-bottom: 8px;">Unconditional Security &amp; ChaQra Networks</h3>
+        <p style="font-size: 13px; color: #C5C8D4; margin: 0;">Designing long-distance point-to-point (150+ km) and point-to-multipoint (ChaQra) QKD systems, decoy-state protocols, and countermeasures against PNS and sequential attacks.</p>
+      </div>
+
+      <div class="raw-card-luxury">
+        <span class="raw-mono-label">02 • QUANTUM CORRELATIONS</span>
+        <h3 style="font-size: 20px; color: #FFFFFF; margin-bottom: 8px;">Multipartite &amp; Device-Independent Theory</h3>
+        <p style="font-size: 13px; color: #C5C8D4; margin: 0;">Investigating multipartite entanglement, EPR steering, quantum contextuality, threshold (Q, P) distillation, and communication complexity advantages in quantum networks.</p>
+      </div>
+
+      <div class="raw-card-luxury">
+        <span class="raw-mono-label">03 • POST-QUANTUM &amp; HYBRID SECURITY</span>
+        <h3 style="font-size: 20px; color: #FFFFFF; margin-bottom: 8px;">QRNGs, PQC &amp; Quantum Machine Learning</h3>
+        <p style="font-size: 13px; color: #C5C8D4; margin: 0;">Building FPGA-accelerated QRNG post-processing, hybrid PQC-quantum network architectures for healthcare and finance, and quantum-trained neural networks for digital security.</p>
+      </div>
+
+      <div class="raw-card-luxury">
+        <span class="raw-mono-label">04 • OPTICAL HARDWARE &amp; OPTIMIZATION</span>
+        <h3 style="font-size: 20px; color: #FFFFFF; margin-bottom: 8px;">Quantum Ising Optimizer &amp; CV-QKD Simulation</h3>
+        <p style="font-size: 13px; color: #C5C8D4; margin: 0;">Developing optical hardware testbeds (<a href="https://quantum-ising-optimizer.shashankg554.workers.dev/" target="_blank">Quantum Ising Optimizer ↗</a>) and realistic MATLAB/Simulink pipelines for CV-QKD and QSDC.</p>
+      </div>
     </div>
   </div>
 

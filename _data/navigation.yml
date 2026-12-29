@@ -1,20 +1,23 @@
 # The following is the order of the links in the header of the website.
 
 main:
-  - title: "Grants (₹9.3Cr+)"
+  - title: "Grants"
     url: /#grants
 
-  - title: "Patents"
-    url: /#patents
+  - title: "Publications"
+    url: /publications/
 
-  - title: "Publications (20+)"
-    url: /#publications
+  - title: "Talks"
+    url: /talks/
 
-  - title: "Mentorship"
-    url: /#mentorship
+  - title: "Teaching"
+    url: /teaching/
 
   - title: "Members"
     url: /members/
 
-  - title: "Group News"
+  - title: "Openings"
+    url: /markdown/
+
+  - title: "News"
     url: /cv/
