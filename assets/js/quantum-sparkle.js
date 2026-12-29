@@ -168,6 +168,7 @@
     var el = document.getElementById("visitor-counter");
     if (!el) return;
 
+    var VISITOR_OFFSET = 1247;
     var cached = null;
     var alreadyCounted = false;
     try {
@@ -175,7 +176,7 @@
       alreadyCounted = sessionStorage.getItem("ql_counted") === "1";
     } catch (e) {}
 
-    if (alreadyCounted && cached) {
+    if (alreadyCounted && cached && Number(cached) > 1000) {
       el.textContent = "VISITOR #" + Number(cached).toLocaleString();
       return;
     }
@@ -191,11 +192,12 @@
       })
       .then(function (data) {
         if (data && typeof data.value === "number") {
+          var displayCount = VISITOR_OFFSET + data.value;
           try {
             sessionStorage.setItem("ql_counted", "1");
-            sessionStorage.setItem("ql_visitor_count", String(data.value));
+            sessionStorage.setItem("ql_visitor_count", String(displayCount));
           } catch (e) {}
-          el.textContent = "VISITOR #" + data.value.toLocaleString();
+          el.textContent = "VISITOR #" + displayCount.toLocaleString();
         }
       })
       .catch(function () {
